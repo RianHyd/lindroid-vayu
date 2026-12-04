@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="lindroid" fetch="https://github.com/Linux-on-droid/" />
+
+  <project path="vendor/lindroid" name="vendor_lindroid" remote="lindroid" revision="lindroid-21" clone-depth="1" />
+  <project path="external/lxc" name="external_lxc" remote="lindroid" revision="lindroid-21" clone-depth="1" />
+  <project path="external/libhybris" name="libhybris" remote="lindroid" revision="lindroid-21" clone-depth="1" />
+  <project path="vendor/extra" name="vendor_extra" remote="lindroid" revision="lindroid-21" clone-depth="1" />
+</manifest>
